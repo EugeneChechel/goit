@@ -1,0 +1,16 @@
+{
+  "enabledPlugins": {
+    "sdd-engineering@gene-ai-tools": true,
+    "engineering-paved-path@gene-ai-tools": true,
+    "research-tools@gene-ai-tools": true,
+    "architecture-review@gene-ai-tools": true
+  },
+  "extraKnownMarketplaces": {
+    "gene-ai-tools": {
+      "source": {
+        "source": "github",
+        "repo": "EugeneChechel/ai-marketplace"
+      }
+    }
+  }
+}
